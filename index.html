@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-City Travel Cost Analyzer</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Vis.js -->
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+
+<body>
+
+<div class="header">
+    🌍 Multi-City Travel Cost Analyzer
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <label>Enter Cities (comma separated)</label>
+        <input type="text" id="cities" placeholder="chennai,coimbatore,madurai">
+        <button onclick="createMatrix()">Create Cost Matrix</button>
+
+        <div id="matrix"></div>
+
+        <button class="analyze" onclick="floyd()">Analyze Shortest Paths</button>
+    </div>
+
+    <div class="card">
+        <h2>📊 Shortest Travel Cost Matrix</h2>
+        <div id="result"></div>
+    </div>
+
+    <div class="card">
+        <h2>🗺️ City Network Graph</h2>
+        <div id="graph"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
